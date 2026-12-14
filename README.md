@@ -16,4 +16,6 @@ The "llm_verify_v3.py" file is our LLM work: uncertainty deduplication with an L
 
 Note: All code was written in Visual Studio Code version 1.150.0 (updated multiple times in the project timeline)
 
+Note 2: In the code, all settings were made for the music dataset. There are only small differences for the publications dataset: different attributes.
+
 
